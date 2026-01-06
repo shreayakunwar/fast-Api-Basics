@@ -1,0 +1,81 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+pip-wheel-metadata/
+
+# Installer logs
+pip-log.txt
+
+# Unit test / coverage reports
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Pyenv
+.python-version
+
+# Virtualenv
+venv/
+ENV/
+env/
+.venv/
+.proj/
+
+
+# IDE / editor directories
+.vscode/
+.idea/
+
+# Environment variables / secrets
+.env
+.env.*.local
+
+# DB files
+*.sqlite3
+*.db
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor temporary files
+*~
+*.swp
+
+# Migrations: keep these tracked so schema history is versioned.
+# Do NOT add migrations/ or migrations/versions/ to this file unless you
+# intentionally want to stop tracking migration scripts.
+
+# Notes:
+# - After adding this file, run the following to apply it to previously tracked files:
+#     git rm -r --cached .
+#     git add .
+#     git commit -m "Apply .gitignore"
