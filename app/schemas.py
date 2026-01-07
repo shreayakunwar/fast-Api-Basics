@@ -29,6 +29,7 @@ class QuestionRead(BaseModel):
     question_text: str
     is_active: bool
     choices: Optional[list[ChoiceRead]] = []
+    
     model_config = {"from_attributes": True}
 
     
